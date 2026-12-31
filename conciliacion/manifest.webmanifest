@@ -1,0 +1,17 @@
+{
+  "name": "Conciliación de pagos | Droguería Italiana",
+  "short_name": "Conciliación",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000084",
+  "theme_color": "#000084",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "../iconos/conciliacion.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
