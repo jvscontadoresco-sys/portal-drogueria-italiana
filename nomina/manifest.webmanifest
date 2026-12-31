@@ -1,0 +1,17 @@
+{
+  "name": "Turnos y nómina | Droguería Italiana",
+  "short_name": "Nómina",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#007134",
+  "theme_color": "#007134",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "../iconos/nomina.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
