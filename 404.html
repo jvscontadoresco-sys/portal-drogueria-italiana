@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Portal de sistemas | Droguería Italiana S&D</title>
+<script>
+/* Si escriben la dirección con mayúsculas, tilde o algo de más, se lleva al
+   sistema correcto. Lo que no se reconoce va a la portada. */
+(function () {
+  var base = location.hostname.indexOf('github.io') >= 0 || /^\/portal-drogueria-italiana(\/|$)/.test(location.pathname) ? '/portal-drogueria-italiana/' : '/';
+  var ruta = location.pathname;
+  try { ruta = decodeURIComponent(ruta); } catch (e) { }
+  ruta = ruta.substring(base.length - 1).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  location.replace(base + (/nomina|turno/.test(ruta) ? 'nomina/' : /concilia|recaudo/.test(ruta) ? 'conciliacion/' : ''));
+})();
+</script></head>
+<body style="font-family:Arial,sans-serif;padding:40px;color:#000084">Abriendo el portal…</body></html>
